@@ -1,0 +1,33 @@
+{
+  "name": "code-doc-agent",
+  "displayName": "Code Doc Agent",
+  "description": "Calls a local/remote doc_agent backend to generate or incrementally update function documentation for the current workspace.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeDocAgent.generateForWorkspace",
+        "title": "Doc Agent: Generate documentation for the current workspace (full)"
+      },
+      {
+        "command": "codeDocAgent.generateForChanges",
+        "title": "Doc Agent: Generate documentation only for changed functions (incremental)"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

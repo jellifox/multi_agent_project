@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.doc_agent/
+node_modules/
+out/
+*.sqlite
+.env
